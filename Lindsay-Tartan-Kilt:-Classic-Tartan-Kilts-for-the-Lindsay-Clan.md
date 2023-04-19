@@ -1,0 +1,3 @@
+The Lindsay tartan is a traditional Scottish garment made of tartan fabric in the Lindsay clan's specific tartan pattern. The [Lindsay Tartan Kilt](https://topkilt.com/lindsay-tartan-kilt/) is typically worn around the waist, pleated, and paired with other accessories like a sporran, kilt hose, and ghillie brogues, creating a classic and sophisticated look.
+![lindsay tartan kilt](https://scottishkiltshop.com/products/custom-made-tartan-trews)
+#lindsaytartankilt #lindsayplaid #lindsaytartan #kilttartan #menskilt
